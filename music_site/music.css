@@ -1,0 +1,51 @@
+body {
+  font-family: "Times New Roman", Times, serif;
+  background-image: url("https://i8.amplience.net/i/naras/Billie-Eilish-2024-GettyImages-2153227184");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+h1 {
+  text-align: center;
+  color: rgb(142, 171, 248);       /* change this color if you want */
+  margin-top: 40px;
+}
+h3 {
+  text-align: center;
+  color: rgb(38, 38, 250);       /* change this color if you want */
+  margin-top: 40px;
+}
+/* Center the table */
+table {
+  margin: 40px auto;
+  border-collapse: collapse;
+  min-width: 400px;
+  background-color: rgba(115, 148, 255, 0.5);
+
+}
+
+/* Borders for table, header, and data cells */
+table, th, td {
+  border: 2px solid lightskyblue;
+}
+
+/* Table header styling */
+th {
+  padding: 10px;
+  color: aliceblue;
+}
+
+/* Table cell styling */
+td {
+  padding: 8px 12px;
+  text-align: center;
+  color: aliceblue;
+}
+
+div {
+  padding: 8px 12px;
+  text-align: center;
+  color: aliceblue;
+  background-color: rgba(115, 148, 255, 0.5);
+}
